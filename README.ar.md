@@ -18,12 +18,19 @@
 - JavaScript فقط من غيرCSS فلاتر المنتجات ومعرض الصور مبنيين بـ 
 
 ## لقطات الشاشة
-![Desktop-Home](screenshots/home.png)
-![Desktop-About](screenshots/about.png)
-![Desktop-Products](screenshots/products.png)
-![Desktop-Products-details](screenshots/product-details.png)
-![Mobile-Home](screenshots/home-phone.png)
-![Mobile-Product-details](screenshots/product-details-phone.png)
+<p align="center">
+  <img src="screenshots/home.png" width="49%">
+  <img src="screenshots/products.png" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/product-details.png" width="49%">
+  <img src="screenshots/about.png" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/home-phone.png.png" width="24%">
+  <img src="screenshots/about-phone.png" width="24%">
+  <img src="screenshots/product-details-phone.png" width="24%">
+</p>
 
 ## ملاحظات
 - المشروع واجهة أمامية فقط، وفورم التواصل وزرار السلة غير مربوطين بسيرفر.

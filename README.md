@@ -16,12 +16,19 @@ A multi-page landing website for a fictional electric bike brand (portfolio demo
 - Product filters and image gallery built with pure CSS (no JavaScript)
 
 ## Screenshots
-![Desktop-Home](screenshots/home.png)
-![Desktop-About](screenshots/about.png)
-![Desktop-Products](screenshots/products.png)
-![Desktop-Products-details](screenshots/product-details.png)
-![Mobile-Home](screenshots/home-phone.png)
-![Mobile-Product-details](screenshots/product-details-phone.png)
+<p align="center">
+  <img src="screenshots/home.png" width="49%">
+  <img src="screenshots/products.png" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/product-details.png" width="49%">
+  <img src="screenshots/about.png" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/home-phone.png.png" width="24%">
+  <img src="screenshots/about-phone.png" width="24%">
+  <img src="screenshots/product-details-phone.png" width="24%">
+</p>
 
 ## Notes
 - This is a front-end only project. The contact form and cart button are not connected to a backend.
